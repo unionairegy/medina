@@ -1,484 +1,1232 @@
 
+
+
+
+نايف الشهري
+
+
+index-v3
+
+Export
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شركة تنظيف بالمدينة المنورة | شركة نظافة بالمدينة المنورة وتنظيف خزانات وشقق وفلل</title>
+  <meta name="description" content="شركة تنظيف بالمدينة المنورة وشركة نظافة بالمدينة المنورة تقدم خدمات تنظيف خزانات بالمدينة المنورة، غسيل خزانات بالمدينة المنورة، تنظيف شقق بالمدينة المنورة، غسيل شقق بالمدينة المنورة، تنظيف منازل بالمدينة المنورة، تنظيف فلل بالمدينة المنورة، تنظيف سجاد بالمدينة المنورة، وتنظيف كنب بالمدينة المنورة. اتصل الآن 0549321105." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --primary: #0a4da2;
+      --primary-dark: #06326d;
+      --secondary: #0f766e;
+      --green: #15803d;
+      --green-dark: #166534;
+      --bg: #f4f7fb;
+      --white: #ffffff;
+      --text: #0f172a;
+      --muted: #334155;
+      --border: #cbd5e1;
+      --tip-bg: #f0fdf4;
+      --tip-border: #16a34a;
+      --warn-bg: #fef2f2;
+      --warn-border: #dc2626;
+    }
 
-<title>شركة تنظيف بالمدينة المنورة | شقق وفلل وكنب وخزانات</title>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-<meta name="description" content="خدمات تنظيف الشقق والفلل والمنازل والخزانات والكنب والسجاد والمفروشات والشركات بالمدينة المنورة. اتصل بنا لطلب الخدمة.">
+    html {
+      scroll-behavior: smooth;
+    }
 
-<meta name="theme-color" content="#102D46">
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+      font-size: 16px;
+    }
 
-<style>
-:root {
-  --primary:#102D46;
-  --secondary:#159B79;
-  --light:#F3F7FA;
-  --text:#263746;
-  --white:#fff;
-}
-* {box-sizing:border-box}
-body {
-  margin:0;
-  font-family:Tahoma,Arial,sans-serif;
-  color:var(--text);
-  line-height:1.8;
-  background:#fff;
-}
-.container {
-  width:min(1120px,92%);
-  margin:auto;
-}
-header {
-  background:var(--primary);
-  color:white;
-  padding:18px 0;
-}
-.nav {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-}
-.brand {font-size:22px;font-weight:bold}
-.hero {
-  background:linear-gradient(120deg,#102D46,#1B526B);
-  color:white;
-  padding:85px 0;
-}
-.hero h1 {font-size:clamp(30px,5vw,48px);line-height:1.4}
-.hero p {font-size:18px;color:#E0EDF3;max-width:700px}
-.btn {
-  display:inline-block;
-  padding:13px 23px;
-  border-radius:9px;
-  text-decoration:none;
-  font-weight:bold;
-  margin:7px 4px;
-}
-.btn-green {background:var(--secondary);color:white}
-.btn-white {background:white;color:var(--primary)}
-section {padding:65px 0}
-.section-title {text-align:center;margin-bottom:35px}
-.section-title h2 {color:var(--primary);font-size:29px}
-.section-title p {color:#64748b}
-.services {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:18px;
-}
-.service {
-  background:white;
-  border:1px solid #E3EAF0;
-  padding:23px;
-  border-radius:13px;
-  box-shadow:0 5px 18px #102D460A;
-}
-.service h3 {color:var(--primary);font-size:18px}
-.service p {color:#64748b;font-size:14px}
-.service-icon {font-size:30px}
-.details {background:var(--light)}
-.detail-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:30px;
-}
-.detail-box {
-  background:white;
-  border-radius:14px;
-  padding:25px;
-}
-.detail-box h3 {color:var(--primary)}
-.contact {background:var(--primary);color:white}
-.form-box {
-  background:white;
-  color:var(--text);
-  max-width:650px;
-  margin:auto;
-  padding:30px;
-  border-radius:15px;
-}
-input,select,textarea {
-  width:100%;
-  padding:14px;
-  border:1px solid #D8E1E8;
-  border-radius:8px;
-  margin:7px 0 15px;
-  font:inherit;
-}
-button {
-  border:0;
-  cursor:pointer;
-  font:inherit;
-}
-.submit {
-  background:var(--secondary);
-  color:white;
-  padding:15px;
-  border-radius:9px;
-  width:100%;
-  font-weight:bold;
-}
-.faq details {
-  border-bottom:1px solid #E2E8F0;
-  padding:17px 0;
-}
-.faq summary {
-  font-weight:bold;
-  cursor:pointer;
-  color:var(--primary);
-}
-.map iframe {
-  width:100%;
-  height:350px;
-  border:0;
-  border-radius:13px;
-}
-footer {
-  background:#0A2032;
-  color:white;
-  padding:30px 0;
-  text-align:center;
-}
-.float-wa {
-  position:fixed;
-  bottom:20px;
-  left:20px;
-  z-index:99;
-  background:#20B96B;
-  color:white;
-  border-radius:50px;
-  padding:13px 20px;
-  text-decoration:none;
-  font-weight:bold;
-  box-shadow:0 4px 15px #0003;
-}
-@media(max-width:800px) {
-  .services {grid-template-columns:repeat(2,1fr)}
-  .detail-grid {grid-template-columns:1fr}
-  .hero {padding:55px 0}
-}
-@media(max-width:480px) {
-  .services {grid-template-columns:1fr 1fr;gap:10px}
-  .service {padding:15px}
-  .brand {font-size:18px}
-}
-</style>
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 9px 0;
+      font-size: 0.92rem;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .topbar a {
+      color: #38bdf8;
+      font-weight: 800;
+      text-decoration: none;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    /* Header */
+    header {
+      background: var(--white);
+      border-bottom: 2px solid var(--primary);
+      position: sticky;
+      top: 0;
+      z-index: 950;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 13px 0;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+
+    .nav-links a:hover {
+      background: var(--primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+
+    .call-header {
+      background: var(--green);
+      color: var(--white);
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 900;
+      direction: ltr;
+    }
+
+    /* 1. HERO SECTION */
+    .hero {
+      background: linear-gradient(135deg, #052659 0%, #0a4da2 58%, #0f766e 100%);
+      color: var(--white);
+      padding: 54px 0 60px;
+    }
+
+    .hero-box {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 18px;
+    }
+
+    .hero-paragraph {
+      background: rgba(15, 23, 42, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 22px 24px;
+      font-size: 1.07rem;
+      line-height: 1.95;
+      color: #f8fafc;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-call {
+      background: var(--white);
+      color: var(--primary-dark);
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-weight: 900;
+      font-size: 1.06rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-wa {
+      background: #16a34a;
+      color: var(--white);
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-weight: 900;
+      font-size: 1.06rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* General Sections */
+    section {
+      padding: 50px 0;
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+      border-right: 5px solid var(--primary);
+      padding-right: 14px;
+    }
+
+    .section-header h2 {
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* 2. SERVICES BLOCKS (3 Cards Per Block) */
+    .services-mega-block {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 28px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    .block-label {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--secondary);
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    .cards-row-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card h3 {
+      font-size: 1.24rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 0.96rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .service-card ul {
+      padding-right: 18px;
+      margin-bottom: 16px;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .service-card li {
+      margin-bottom: 6px;
+    }
+
+    .card-btn {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: var(--white);
+      padding: 11px;
+      border-radius: 8px;
+      font-weight: 800;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .card-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    /* 3 & 4. TABLES: TIPS & WARNINGS */
+    .table-wrap {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    table.seo-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+    }
+
+    table.seo-table thead.tips-head {
+      background: var(--secondary);
+      color: var(--white);
+    }
+
+    table.seo-table thead.warn-head {
+      background: #b91c1c;
+      color: var(--white);
+    }
+
+    table.seo-table th {
+      padding: 15px 18px;
+      font-size: 1.04rem;
+      font-weight: 900;
+    }
+
+    table.seo-table td {
+      padding: 15px 18px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 0.97rem;
+      vertical-align: top;
+    }
+
+    table.seo-table tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    table.seo-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* 5. EMAIL SUBMISSION FORM */
+    .form-section-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--primary);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label {
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      background: #f8fafc;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: var(--white);
+    }
+
+    .form-submit {
+      background: var(--primary);
+      color: var(--white);
+      border: none;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 1.08rem;
+      font-weight: 900;
+      cursor: pointer;
+      font-family: inherit;
+      margin-top: 8px;
+    }
+
+    .form-submit:hover {
+      background: var(--primary-dark);
+    }
+
+    .form-status {
+      margin-top: 12px;
+      font-weight: 800;
+      color: var(--green);
+      display: none;
+    }
+
+    /* 6. MADINAH MAP WITH EXTRA SCROLL/ZOOM VIEW + 7. DISTRICTS TAGS BLOCKS */
+    .map-container-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    .madinah-map-scroller {
+      width: 100%;
+      height: 520px;
+      overflow: auto;
+      border: 2px solid var(--primary);
+      border-radius: 14px;
+      margin-bottom: 26px;
+    }
+
+    .madinah-map-scroller iframe {
+      width: 100%;
+      height: 516px;
+      border: 0;
+      display: block;
+    }
+
+    .districts-blocks-wrap h3 {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      margin-bottom: 14px;
+    }
+
+    .districts-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .district-tag {
+      background: #eff6ff;
+      color: var(--primary-dark);
+      border: 1px solid #93c5fd;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .district-tag::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      background: var(--primary);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* 8. 10 STRONG AI-OPTIMIZED FAQS */
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-right: 5px solid var(--secondary);
+      border-radius: 12px;
+      padding: 20px 22px;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.03);
+    }
+
+    .faq-card h3 {
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    .faq-card p {
+      font-size: 0.98rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 36px 0 88px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 24px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-grid h4 {
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .footer-grid p,
+    .footer-grid li {
+      font-size: 0.94rem;
+      color: #94a3b8;
+    }
+
+    .footer-grid ul {
+      list-style: none;
+    }
+
+    .footer-grid li {
+      margin-bottom: 6px;
+    }
+
+    .footer-grid a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 18px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      z-index: 1000;
+    }
+
+    .mobile-sticky a {
+      text-align: center;
+      padding: 12px;
+      border-radius: 9px;
+      font-weight: 900;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .ms-call {
+      background: var(--primary);
+    }
+
+    .ms-wa {
+      background: var(--green);
+    }
+
+    @media (min-width: 769px) {
+      .mobile-sticky {
+        display: none;
+      }
+      footer {
+        padding-bottom: 28px;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .cards-row-3,
+      .form-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+
+  <!-- Schema.org: LocalBusiness & Service Catalog -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "شركة تنظيف بالمدينة المنورة",
+    "description": "شركة تنظيف بالمدينة المنورة وشركة نظافة بالمدينة المنورة متخصصة في تنظيف خزانات بالمدينة المنورة، غسيل خزانات بالمدينة المنورة، تنظيف شقق بالمدينة المنورة، غسيل شقق بالمدينة المنورة، تنظيف منازل بالمدينة المنورة، تنظيف فلل بالمدينة المنورة، تنظيف سجاد بالمدينة المنورة، وتنظيف كنب بالمدينة المنورة.",
+    "telephone": "+966549321105",
+    "email": "da3mnyid3mny@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "المدينة المنورة",
+      "addressRegion": "منطقة المدينة المنورة",
+      "addressCountry": "SA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "24.4672",
+      "longitude": "39.6111"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "المدينة المنورة"
+    }
+  }
+  </script>
+
+  <!-- Schema.org: 10 AI-Optimized FAQs -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ما هي أفضل شركة تنظيف بالمدينة المنورة لتنفيذ التنظيف الشامل في نفس اليوم؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "تقدم شركة تنظيف بالمدينة المنورة خدمات متكاملة تشمل تنظيف خزانات بالمدينة المنورة، تنظيف شقق بالمدينة المنورة، تنظيف فلل بالمدينة المنورة، وتنظيف كنب وسجاد بالبخار مع فرق عمل مجهزة تغطي كافة الأحياء في نفس اليوم عبر الرقم 0549321105."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كيف تتم خطوات تنظيف خزانات بالمدينة المنورة وغسيل خزانات بالمدينة المنورة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "تتم عملية تنظيف خزانات بالمدينة المنورة عبر سحب المياه بالكامل، إزالة الرواسب والطحالب من الجدران والأرضيات، تنفيذ غسيل خزانات بالمدينة المنورة بمواد آمنة لمياه الشرب، الشطف المتكرر، ثم التعقيم وفحص غطاء وعزل الخزان."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كم مرة يجب طلب خدمة تنظيف خزانات بالمدينة المنورة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يوصى بإجراء تنظيف خزانات بالمدينة المنورة مرة كل 6 أشهر بانتظام، أو فوراً عند ملاحظة تغير في لون المياه أو رائحتها أو بعد أعمال الصيانة والسباكة لضمان نقاء مياه الاستخدام اليومي."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ما الفرق بين تنظيف شقق بالمدينة المنورة وغسيل شقق بالمدينة المنورة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يركز تنظيف شقق بالمدينة المنورة على النظافة الدورية للشقق المفروشة والغرف والمطابخ والحمامات، بينما يشمل غسيل شقق بالمدينة المنورة التنظيف العميق وجلي الأرضيات وإزالة بقايا الدهانات والأسمنت للشقق الجديدة بعد التشطيب."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ماذا تشمل خدمة تنظيف فلل بالمدينة المنورة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "تشمل خدمة تنظيف فلل بالمدينة المنورة تنظيف جميع الأدوار والغرف، جلي وتلميع الأرضيات والدرج، تنظيف الواجهات الزجاجية، غسيل الأحواش والمداخل الخارجية، وتنظيف الملاحق والمسابح."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل يتم تنفيذ تنظيف سجاد بالمدينة المنورة وتنظيف كنب بالمدينة المنورة في المنزل أم في مغسلة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يتم تنفيذ تنظيف سجاد بالمدينة المنورة وتنظيف كنب بالمدينة المنورة في نفس منزل العميل باستخدام ماكينات البخار الحديثة والشفط القوي والتجفيف السريع دون الحاجة لنقل المفروشات."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل المواد المستخدمة في شركة نظافة بالمدينة المنورة آمنة على الأطفال وكبار السن؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نعم، تستخدم شركة نظافة بالمدينة المنورة منظفات ومطهرات آمنة ومصرح بها لا تترك أبخرة ضارة أو بقايا كيميائية على الخزانات أو الكنب أو الأرضيات."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كم تستغرق مدة تنفيذ تنظيف شقق بالمدينة المنورة أو تنظيف خزانات بالمدينة المنورة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يستغرق تنظيف خزانات بالمدينة المنورة من ساعة إلى ساعتين حسب سعة الخزان، بينما يستغرق تنظيف شقق بالمدينة المنورة من 3 إلى 6 ساعات حسب مساحة الشقة وحالتها."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل تغطي خدمات شركة تنظيف بالمدينة المنورة جميع أحياء المدينة المنورة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نعم، تغطي فرقنا جميع أحياء المدينة المنورة مثل العزيزية، العوالي، قباء، شوران، الدفاع، السلام، الملك فهد، الهجرة، الرانوناء، الحزام، الخالدية، الجرف، والأزهري."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كيف يمكنني حجز موعد أو طلب عرض سعر من شركة تنظيف بالمدينة المنورة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يمكنك الاتصال المباشر على الرقم 0549321105، أو التواصل عبر الواتساب، أو تعبئة نموذج الطلب في الصفحة ليصلك الرد وتأكيد الموعد خلال دقائق."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-
 <body>
 
-<header>
- <div class="container nav">
-   <div class="brand">[اسم الشركة]</div>
-   <a class="btn btn-green"
-      href="tel:+966549321105">اتصل الآن</a>
- </div>
-</header>
-
-<main>
-
-<section class="hero">
- <div class="container">
-   <h1>شركة تنظيف بالمدينة المنورة</h1>
-   <p>
-    خدمات تنظيف الشقق والفلل والمنازل والخزانات
-    والكنب والسجاد والمفروشات والشركات.
-    تواصل معنا لتحديد الخدمة المناسبة وطلب السعر.
-   </p>
-   <a class="btn btn-green"
-      href="https://wa.me/966549321105">
-      اطلب الخدمة عبر واتساب
-   </a>
-   <a class="btn btn-white"
-      href="tel:+966549321105">
-      اتصل على 0549321105
-   </a>
- </div>
-</section>
-
-<section>
- <div class="container">
-  <div class="section-title">
-   <h2>خدمات التنظيف بالمدينة المنورة</h2>
-   <p>اختر الخدمة التي تحتاج إليها</p>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>شركة تنظيف بالمدينة المنورة — شركة نظافة بالمدينة المنورة</span>
+      <span>اتصال مباشر وواتساب: <a href="tel:0549321105">0549321105</a></span>
+    </div>
   </div>
 
-  <div class="services">
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand">شركة تنظيف بالمدينة المنورة</a>
+      <nav class="nav-links" aria-label="أقسام الصفحة">
+        <a href="#services">الخدمات</a>
+        <a href="#tips-table">النصائح</a>
+        <a href="#warnings-table">التحذيرات</a>
+        <a href="#order-email-form">اطلب خدمة</a>
+        <a href="#madinah-map">خريطة المدينة</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </nav>
+      <a href="tel:0549321105" class="call-header">0549321105</a>
+    </div>
+  </header>
 
-   <article class="service">
-    <div class="service-icon">🏠</div>
-    <h3>تنظيف الشقق</h3>
-    <p>تنظيف غرف الشقق والأرضيات والأثاث
-    والأسطح الداخلية وفق نطاق الخدمة.</p>
-   </article>
+  <!-- 1. HERO SECTION (Large Paragraph Covering All Cleaning Services in Madinah) -->
+  <section id="top" class="hero">
+    <div class="container">
+      <div class="hero-box">
+        <span class="hero-tag">تغطية شاملة لجميع أحياء المدينة المنورة — استجابة فورية</span>
+        <h1>شركة تنظيف بالمدينة المنورة | شركة نظافة بالمدينة المنورة</h1>
+        <p class="hero-paragraph">
+          تُعد <strong>شركة تنظيف بالمدينة المنورة</strong> وجهتك المتكاملة للحصول على أعلى مستوى من النظافة والتعقيم الشامل للمنازل والمنشآت السكنية في كافة أحياء المدينة المنورة، حيث نقدم باقة متكاملة من الخدمات المتخصصة التي تبدأ من <strong>تنظيف خزانات بالمدينة المنورة</strong> و<strong>غسيل خزانات بالمدينة المنورة</strong> الأرضية والعلوية وتطهيرها بمواد آمنة تماماً على مياه الشرب، مروراً بخدمات <strong>تنظيف شقق بالمدينة المنورة</strong> و<strong>غسيل شقق بالمدينة المنورة</strong> سواء كانت شققاً جديدة بعد التشطيب أو شققاً مفروشة، وكذلك <strong>تنظيف منازل بالمدينة المنورة</strong> و<strong>تنظيف فلل بالمدينة المنورة</strong> بأحدث ماكينات جلي وتلميع الأرضيات والواجهات الزجاجية، وصولاً إلى خدمات <strong>تنظيف سجاد بالمدينة المنورة</strong> و<strong>تنظيف كنب بالمدينة المنورة</strong> بالبخار والتجفيف السريع في نفس الموقع دون الحاجة لنقل الأثاث، مع التزام كامل بالمواعيد وجودة التنفيذ على مدار الأسبوع.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:0549321105" class="btn-call">اتصل الآن: 0549321105</a>
+          <a href="https://wa.me/966549321105?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener" class="btn-wa">واتساب مباشر: 0549321105</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-   <article class="service">
-    <div class="service-icon">🏡</div>
-    <h3>تنظيف الفلل</h3>
-    <p>تنظيف الفلل والمساحات الداخلية
-    والغرف والمجالس والممرات.</p>
-   </article>
+  <!-- 2. SERVICES SECTION (Large Blocks, 3 Cards Per Block, All Linked to Al-Madinah Al-Munawwarah) -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>الخدمات التي نقدمها في المدينة المنورة</h2>
+        <p>خدمات نظافة متخصصة وموجهة بالكامل لعملاء المدينة المنورة بأعلى معايير الدقة والأمان.</p>
+      </div>
 
-   <article class="service">
-    <div class="service-icon">🏘️</div>
-    <h3>تنظيف المنازل</h3>
-    <p>خدمات تنظيف المنازل والبيوت
-    حسب المساحة واحتياجات العميل.</p>
-   </article>
+      <!-- Block 1: Core Services (3 Cards) -->
+      <div class="services-mega-block">
+        <div class="block-label">الباقة الأساسية — خدمات التنظيف الأكثر طلباً بالمدينة المنورة</div>
+        <div class="cards-row-3">
+          <!-- Card 1 -->
+          <article class="service-card">
+            <div>
+              <h3>تنظيف خزانات بالمدينة المنورة</h3>
+              <p>
+                نقدم خدمة <strong>تنظيف خزانات بالمدينة المنورة</strong> للخزانات الأرضية والعلوية الخرسانية والفيبر جلاس، مع سحب المياه والرواسب وإزالة الطحالب والترسبات الجيرية من الجدران والأرضيات وتعقيم الخزان بالكامل.
+              </p>
+              <ul>
+                <li>شفط المياه الراكدة وإزالة الرواسب من القاع</li>
+                <li>تنظيف وتعقيم الجدران والسقف بمواد آمنة</li>
+                <li>فحص العزل المائي وأغطية الخزان بالمدينة المنورة</li>
+              </ul>
+            </div>
+            <a href="tel:0549321105" class="card-btn">احجز تنظيف خزانات بالمدينة المنورة</a>
+          </article>
 
-   <article class="service">
-    <div class="service-icon">💧</div>
-    <h3>تنظيف خزانات المياه</h3>
-    <p>تنظيف الخزانات الأرضية والعلوية
-    وإزالة الرواسب والأوساخ.</p>
-   </article>
+          <!-- Card 2 -->
+          <article class="service-card">
+            <div>
+              <h3>تنظيف شقق بالمدينة المنورة</h3>
+              <p>
+                تنفيذ <strong>تنظيف شقق بالمدينة المنورة</strong> لجميع الغرف والصالات والمطابخ والحمامات، مع إزالة الغبار وتنظيف النوافذ والأبواب وتلميع الأرضيات بعناية للشقق المفروشة والفارغة.
+              </p>
+              <ul>
+                <li>تنظيف شامل للغرف والمجالس والممرات</li>
+                <li>إزالة الدهون من المطابخ وتعقيم الحمامات</li>
+                <li>تنظيف الزجاج والشبابيك والأبواب بدقة</li>
+              </ul>
+            </div>
+            <a href="tel:0549321105" class="card-btn">احجز تنظيف شقق بالمدينة المنورة</a>
+          </article>
 
-   <article class="service">
-    <div class="service-icon">🛋️</div>
-    <h3>تنظيف الكنب والمجالس</h3>
-    <p>تنظيف الكنب والمجالس القماشية
-    حسب نوع القماش وحالة المفروشات.</p>
-   </article>
+          <!-- Card 3 -->
+          <article class="service-card">
+            <div>
+              <h3>تنظيف فلل بالمدينة المنورة</h3>
+              <p>
+                فريق متكامل لتقديم خدمة <strong>تنظيف فلل بالمدينة المنورة</strong> تشمل جميع الأدوار الداخلية، السلالم، الواجهات الزجاجية، الأحواش الخارجية، الملاحق، والمسابح بأحدث المعدات.
+              </p>
+              <ul>
+                <li>تنظيف الأدوار المتعددة والغرف والأسطح</li>
+                <li>غسيل الأحواش والمداخل والواجهات الزجاجية</li>
+                <li>جلي وتلميع الرخام والبورسلين بالمدينة المنورة</li>
+              </ul>
+            </div>
+            <a href="tel:0549321105" class="card-btn">احجز تنظيف فلل بالمدينة المنورة</a>
+          </article>
+        </div>
+      </div>
 
-   <article class="service">
-    <div class="service-icon">🧶</div>
-    <h3>تنظيف السجاد والموكيت</h3>
-    <p>تنظيف السجاد والموكيت ومعالجة
-    الأوساخ والبقع حسب الخامة.</p>
-   </article>
+      <!-- Block 2: Complementary Services (3 Cards, All in Al-Madinah Al-Munawwarah) -->
+      <div class="services-mega-block">
+        <div class="block-label">الباقة التكميلية — غسيل الخزانات والشقق والمفروشات بالمدينة المنورة</div>
+        <div class="cards-row-3">
+          <!-- Card 4 -->
+          <article class="service-card">
+            <div>
+              <h3>غسيل خزانات بالمدينة المنورة</h3>
+              <p>
+                تنفيذ <strong>غسيل خزانات بالمدينة المنورة</strong> بمضخات ضغط المياه ومنظفات مصرح بها لمياه الشرب، مع شطف متكرر وتطهير شامل يضمن نقاء المياه وخلوها من أي شوائب أو روائح.
+              </p>
+              <ul>
+                <li>غسيل خزانات أرضية وعلوية بالمدينة المنورة</li>
+                <li>شطف متكامل وتصريف المياه بالكامل</li>
+                <li>تعقيم وضبط نقاء المياه للاستخدام اليومي</li>
+              </ul>
+            </div>
+            <a href="tel:0549321105" class="card-btn">احجز غسيل خزانات بالمدينة المنورة</a>
+          </article>
 
-   <article class="service">
-    <div class="service-icon">🛏️</div>
-    <h3>تنظيف المفروشات</h3>
-    <p>العناية بالمفروشات المنزلية
-    وفق طبيعة النسيج.</p>
-   </article>
+          <!-- Card 5 -->
+          <article class="service-card">
+            <div>
+              <h3>غسيل شقق وتنظيف منازل بالمدينة المنورة</h3>
+              <p>
+                نقدم <strong>غسيل شقق بالمدينة المنورة</strong> و<strong>تنظيف منازل بالمدينة المنورة</strong> للشقق الجديدة بعد التشطيب والمنازل المأهولة، لإزالة بقايا البوية والأسمنت وتلميع السيراميك والرخام.
+              </p>
+              <ul>
+                <li>غسيل شقق بعد التشطيب بالمدينة المنورة</li>
+                <li>تنظيف منازل شامل وتطهير كافة المرافق</li>
+                <li>إزالة آثار الدهانات والغبار الدقيق</li>
+              </ul>
+            </div>
+            <a href="tel:0549321105" class="card-btn">احجز غسيل شقق وتنظيف منازل</a>
+          </article>
 
-   <article class="service">
-    <div class="service-icon">🏢</div>
-    <h3>تنظيف الشركات</h3>
-    <p>خدمات تنظيف الشركات والمكاتب
-    والمنشآت التجارية حسب نطاق العمل.</p>
-   </article>
+          <!-- Card 6 -->
+          <article class="service-card">
+            <div>
+              <h3>تنظيف سجاد وكنب بالمدينة المنورة</h3>
+              <p>
+                خدمة <strong>تنظيف سجاد بالمدينة المنورة</strong> و<strong>تنظيف كنب بالمدينة المنورة</strong> والمجالس العربية بالبخار لإزالة البقع الصعبة والروائح مع تجفيف سريع في نفس المنزل دون نقل الأثاث.
+              </p>
+              <ul>
+                <li>تنظيف كنب بالمدينة المنورة بالبخار والتعقيم</li>
+                <li>تنظيف سجاد بالمدينة المنورة والموكيت في مكانه</li>
+                <li>منظفات تحافظ على الألوان والأنسجة</li>
+              </ul>
+            </div>
+            <a href="tel:0549321105" class="card-btn">احجز تنظيف سجاد وكنب بالمدينة المنورة</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- 3. TIPS TABLE -->
+  <section id="tips-table" style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>النصائح — إرشادات مهمة قبل وبعد التنظيف بالمدينة المنورة</h2>
+        <p>خطوات عملية تساعدك في الحفاظ على نظافة الخزانات والشقق والمفروشات لأطول فترة ممكنة.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="seo-table">
+          <thead class="tips-head">
+            <tr>
+              <th style="width: 28%;">البند / الخدمة</th>
+              <th>النصيحة العملية للعميل</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>تنظيف خزانات بالمدينة المنورة</strong></td>
+              <td>احرص على جدولة تنظيف وغسيل خزانات المياه مرة كل 6 أشهر بانتظام لمنع تراكم الطحالب والرواسب الجيرية والحفاظ على نقاء مياه الشرب والاستخدام.</td>
+            </tr>
+            <tr>
+              <td><strong>تجهيز الخزان قبل الغسيل</strong></td>
+              <td>أغلق محبس المياه الرئيسي المغذي للخزان قبل موعد الزيارة بـ 3 إلى 4 ساعات لتقليل هدر المياه وتسريع عملية التفريغ والغسيل والتعقيم.</td>
+            </tr>
+            <tr>
+              <td><strong>تنظيف شقق بالمدينة المنورة</strong></td>
+              <td>حدد مسبقاً ما إذا كانت الشقة مفروشة أم جديدة بعد التشطيب لتجهيز ماكينات جلي السيراميك ومواد إزالة آثار الدهانات والأسمنت المناسبة.</td>
+            </tr>
+            <tr>
+              <td><strong>تنظيف كنب بالمدينة المنورة</strong></td>
+              <td>عند انسكاب القهوة أو العصائر على الكنب، امسح السائل فوراً بقطعة قماش قطنية جافة بالضغط الخفيف دون فرك حتى لا تتغلغل البقعة داخل الأنسجة.</td>
+            </tr>
+            <tr>
+              <td><strong>تنظيف سجاد بالمدينة المنورة</strong></td>
+              <td>احرص على تهوية الغرفة وفتح النوافذ أو تشغيل المراوح بعد الانتهاء من التنظيف بالبخار لتسريع الجفاف التام للسجاد والكنب خلال ساعات قليلة.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. WARNINGS TABLE -->
+  <section id="warnings-table" style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>التحذيرات — أشياء ما ينفعش تعملها أثناء أو بعد التنظيف</h2>
+        <p>تجنب هذه الأخطاء الشائعة لحماية خزانات المياه والأرضيات والكنب من التلف.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="seo-table">
+          <thead class="warn-head">
+            <tr>
+              <th style="width: 28%;">التحذير</th>
+              <th>السبب والضرر الناتج عنه</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ممنوع استخدام الكلور المركز أو المنظفات الصناعية في الخزان</strong></td>
+              <td>استخدام مواد كيميائية غير مخصصة لخزانات مياه الشرب أو بتركيزات عشوائية يترك رواسب خطيرة وتفاعلات تضر بصحة الأسرة والسباكة.</td>
+            </tr>
+            <tr>
+              <td><strong>ممنوع سكب الفلاش أو الأحماض القوية على الرخام والبورسلين</strong></td>
+              <td>الأحماض الكاوية تحرق طبقة اللمعان الطبيعية وتسبب تآكلاً وبقعاً دائمة في الأرضيات لا يمكن إصلاحها إلا بالجلي العميق.</td>
+            </tr>
+            <tr>
+              <td><strong>ممنوع غسل الكنب والسجاد بكميات ماء كبيرة يدوياً</strong></td>
+              <td>تشبّع الإسفنج الداخلي للكنب بالماء دون شفط احترافي يؤدي إلى تعفن الحشوة وظهور روائح رطوبة كريهة يصعب التخلص منها.</td>
+            </tr>
+            <tr>
+              <td><strong>ممنوع ترك غطاء الخزان غير محكم الإغلاق</strong></td>
+              <td>عدم إحكام إغلاق غطاء الخزان العلوي أو الأرضي بعد الغسيل يعرّض المياه النظيفة لدخول الأتربة والحشرات خلال أيام قليلة.</td>
+            </tr>
+            <tr>
+              <td><strong>تجنب العروض العشوائية بدون خطوات تعقيم واضحة</strong></td>
+              <td>اختصار خطوات الشطف والتعقيم أو استخدام عمالة غير مدربة يؤدي لنتيجة سطحية وإتلاف الأقمشة والأرضيات الحساسة.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. EMAIL SUBMISSION FORM (Linked to da3mnyid3mny@gmail.com) -->
+  <section id="order-email-form" style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>نموذج طلب خدمة تنظيف بالمدينة المنورة</h2>
+        <p>أرسل تفاصيل طلبك مباشرة وسيتم استلامه والرد عليك في أسرع وقت.</p>
+      </div>
+
+      <div class="form-section-box">
+        <form id="madinahEmailForm" onsubmit="submitToEmail(event)">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="clientName">الاسم بالكامل</label>
+              <input type="text" id="clientName" name="clientName" required placeholder="أدخل اسمك الكريم" />
+            </div>
+
+            <div class="form-field">
+              <label for="clientPhone">رقم الجوال</label>
+              <input type="tel" id="clientPhone" name="clientPhone" required placeholder="05xxxxxxxx" />
+            </div>
+
+            <div class="form-field">
+              <label for="clientService">الخدمة المطلوبة بالمدينة المنورة</label>
+              <select id="clientService" name="clientService" required>
+                <option value="تنظيف خزانات بالمدينة المنورة">تنظيف خزانات بالمدينة المنورة</option>
+                <option value="غسيل خزانات بالمدينة المنورة">غسيل خزانات بالمدينة المنورة</option>
+                <option value="تنظيف شقق بالمدينة المنورة">تنظيف شقق بالمدينة المنورة</option>
+                <option value="غسيل شقق بالمدينة المنورة">غسيل شقق بالمدينة المنورة</option>
+                <option value="تنظيف منازل بالمدينة المنورة">تنظيف منازل بالمدينة المنورة</option>
+                <option value="تنظيف فلل بالمدينة المنورة">تنظيف فلل بالمدينة المنورة</option>
+                <option value="تنظيف سجاد بالمدينة المنورة">تنظيف سجاد بالمدينة المنورة</option>
+                <option value="تنظيف كنب بالمدينة المنورة">تنظيف كنب بالمدينة المنورة</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="clientDistrict">الحي في المدينة المنورة</label>
+              <input type="text" id="clientDistrict" name="clientDistrict" required placeholder="مثال: العزيزية، العوالي، قباء، شوران..." />
+            </div>
+
+            <div class="form-field full">
+              <label for="clientDetails">تفاصيل إضافية (مساحة الشقة / عدد الخزانات / الموعد المفضل)</label>
+              <textarea id="clientDetails" name="clientDetails" rows="4" placeholder="اكتب تفاصيل طلبك هنا ليتم تحديد السعر والموعد بدقة"></textarea>
+            </div>
+
+            <div class="form-field full">
+              <button type="submit" class="form-submit">إرسال الطلب عبر البريد الإلكتروني الآن</button>
+              <div id="formStatus" class="form-status">جاري فتح تطبيق البريد لإرسال طلبك إلى da3mnyid3mny@gmail.com...</div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. MADINAH MAP WITH EXTRA SCROLL VIEW + 7. MADINAH DISTRICTS AS TAG BLOCKS -->
+  <section id="madinah-map" style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>خريطة المدينة المنورة ونطاق تغطية خدمات التنظيف</h2>
+        <p>تغطية ميدانية شاملة لكافة أحياء المدينة المنورة شمالاً وجنوباً وشرقاً وغرباً.</p>
+      </div>
+
+      <div class="map-container-card">
+        <!-- Map with Extra Scroll/Zoom Area -->
+        <div class="madinah-map-scroller">
+          <iframe
+            title="خريطة خدمات التنظيف في المدينة المنورة"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=39.4200%2C24.3300%2C39.8000%2C24.6100&amp;layer=mapnik&amp;marker=24.4672%2C39.6111">
+          </iframe>
+        </div>
+
+        <!-- Madinah Districts as Tag Blocks Directly Under the Map -->
+        <div class="districts-blocks-wrap">
+          <h3>أحياء المدينة المنورة التي تشملها خدماتنا</h3>
+          <div class="districts-tags">
+            <span class="district-tag">حي العزيزية</span>
+            <span class="district-tag">حي العوالي</span>
+            <span class="district-tag">حي قباء</span>
+            <span class="district-tag">حي شوران</span>
+            <span class="district-tag">حي الدفاع</span>
+            <span class="district-tag">حي السلام</span>
+            <span class="district-tag">حي الملك فهد</span>
+            <span class="district-tag">حي الهجرة</span>
+            <span class="district-tag">حي الرانوناء</span>
+            <span class="district-tag">حي الخالدية</span>
+            <span class="district-tag">حي الحزام</span>
+            <span class="district-tag">حي الجرف</span>
+            <span class="district-tag">حي الأزهري</span>
+            <span class="district-tag">حي المطار</span>
+            <span class="district-tag">حي النصر</span>
+            <span class="district-tag">حي سيد الشهداء</span>
+            <span class="district-tag">حي القبلتين</span>
+            <span class="district-tag">حي السحمان</span>
+            <span class="district-tag">حي العنابس</span>
+            <span class="district-tag">حي بني حارثة</span>
+            <span class="district-tag">حي باقدو</span>
+            <span class="district-tag">حي المبعوث</span>
+            <span class="district-tag">حي القصواء</span>
+            <span class="district-tag">حي مذينب</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. 10 STRONG AI-OPTIMIZED FAQS -->
+  <section id="faq" style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>الأسئلة الشائعة حول شركة تنظيف بالمدينة المنورة</h2>
+        <p>إجابات دقيقة ومباشرة تغطي كافة استفسارات العملاء ومحركات البحث الذكية حول خدمات التنظيف في المدينة المنورة.</p>
+      </div>
+
+      <div class="faq-list">
+        <article class="faq-card">
+          <h3>1. ما هي أفضل شركة تنظيف بالمدينة المنورة لتنفيذ التنظيف الشامل في نفس اليوم؟</h3>
+          <p>تقدم <strong>شركة تنظيف بالمدينة المنورة</strong> خدمات متكاملة تشمل تنظيف خزانات بالمدينة المنورة، تنظيف شقق بالمدينة المنورة، تنظيف فلل بالمدينة المنورة، وتنظيف كنب وسجاد بالبخار مع فرق عمل مجهزة تغطي كافة الأحياء في نفس اليوم عبر الرقم 0549321105.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>2. كيف تتم خطوات تنظيف خزانات بالمدينة المنورة وغسيل خزانات بالمدينة المنورة؟</h3>
+          <p>تتم عملية <strong>تنظيف خزانات بالمدينة المنورة</strong> عبر سحب المياه بالكامل، إزالة الرواسب والطحالب من الجدران والأرضيات، تنفيذ <strong>غسيل خزانات بالمدينة المنورة</strong> بمواد آمنة لمياه الشرب، الشطف المتكرر، ثم التعقيم وفحص غطاء وعزل الخزان.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>3. كم مرة يجب طلب خدمة تنظيف خزانات بالمدينة المنورة؟</h3>
+          <p>يوصى بإجراء تنظيف خزانات بالمدينة المنورة مرة كل 6 أشهر بانتظام، أو فوراً عند ملاحظة تغير في لون المياه أو رائحتها أو بعد أعمال الصيانة والسباكة لضمان نقاء مياه الاستخدام اليومي.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>4. ما الفرق بين تنظيف شقق بالمدينة المنورة وغسيل شقق بالمدينة المنورة؟</h3>
+          <p>يركز <strong>تنظيف شقق بالمدينة المنورة</strong> على النظافة الدورية للشقق المفروشة والغرف والمطابخ والحمامات، بينما يشمل <strong>غسيل شقق بالمدينة المنورة</strong> التنظيف العميق وجلي الأرضيات وإزالة بقايا الدهانات والأسمنت للشقق الجديدة بعد التشطيب.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>5. ماذا تشمل خدمة تنظيف فلل بالمدينة المنورة؟</h3>
+          <p>تشمل خدمة <strong>تنظيف فلل بالمدينة المنورة</strong> تنظيف جميع الأدوار والغرف، جلي وتلميع الأرضيات والدرج، تنظيف الواجهات الزجاجية، غسيل الأحواش والمداخل الخارجية، وتنظيف الملاحق والمسابح.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>6. هل يتم تنفيذ تنظيف سجاد بالمدينة المنورة وتنظيف كنب بالمدينة المنورة في المنزل أم في مغسلة؟</h3>
+          <p>يتم تنفيذ <strong>تنظيف سجاد بالمدينة المنورة</strong> و<strong>تنظيف كنب بالمدينة المنورة</strong> في نفس منزل العميل باستخدام ماكينات البخار الحديثة والشفط القوي والتجفيف السريع دون الحاجة لنقل المفروشات.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>7. هل المواد المستخدمة في شركة نظافة بالمدينة المنورة آمنة على الأطفال وكبار السن؟</h3>
+          <p>نعم، تستخدم <strong>شركة نظافة بالمدينة المنورة</strong> منظفات ومطهرات آمنة ومصرح بها لا تترك أبخرة ضارة أو بقايا كيميائية على الخزانات أو الكنب أو الأرضيات.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>8. كم تستغرق مدة تنفيذ تنظيف شقق بالمدينة المنورة أو تنظيف خزانات بالمدينة المنورة؟</h3>
+          <p>يستغرق تنظيف خزانات بالمدينة المنورة من ساعة إلى ساعتين حسب سعة الخزان، بينما يستغرق تنظيف شقق بالمدينة المنورة من 3 إلى 6 ساعات حسب مساحة الشقة وحالتها.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>9. هل تغطي خدمات شركة تنظيف بالمدينة المنورة جميع أحياء المدينة المنورة؟</h3>
+          <p>نعم، تغطي فرقنا جميع أحياء المدينة المنورة مثل العزيزية، العوالي، قباء، شوران، الدفاع، السلام، الملك فهد، الهجرة، الرانوناء، الحزام، الخالدية، الجرف، والأزهري.</p>
+        </article>
+
+        <article class="faq-card">
+          <h3>10. كيف يمكنني حجز موعد أو طلب عرض سعر من شركة تنظيف بالمدينة المنورة؟</h3>
+          <p>يمكنك الاتصال المباشر على الرقم 0549321105، أو التواصل عبر الواتساب، أو تعبئة نموذج الطلب في الصفحة ليصلك الرد وتأكيد الموعد خلال دقائق.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>شركة تنظيف بالمدينة المنورة</h4>
+          <p>شركة نظافة بالمدينة المنورة متخصصة في تنظيف خزانات بالمدينة المنورة، غسيل خزانات، تنظيف شقق، تنظيف منازل وفلل، وتنظيف كنب وسجاد بأعلى معايير الجودة.</p>
+        </div>
+        <div>
+          <h4>خدماتنا بالمدينة المنورة</h4>
+          <ul>
+            <li>تنظيف خزانات بالمدينة المنورة</li>
+            <li>تنظيف شقق بالمدينة المنورة</li>
+            <li>تنظيف فلل بالمدينة المنورة</li>
+            <li>تنظيف سجاد وكنب بالمدينة المنورة</li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل معنا مباشرة</h4>
+          <ul>
+            <li>الجوال: <a href="tel:0549321105" dir="ltr">0549321105</a></li>
+            <li>واتساب: <a href="https://wa.me/966549321105" target="_blank" rel="noopener" dir="ltr">+966549321105</a></li>
+            <li>البريد: <a href="mailto:da3mnyid3mny@gmail.com">da3mnyid3mny@gmail.com</a></li>
+            <li>الموقع: المدينة المنورة، المملكة العربية السعودية</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة &copy; 2026 — شركة تنظيف بالمدينة المنورة | 0549321105
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky">
+    <a href="tel:0549321105" class="ms-call">اتصل الآن: 0549321105</a>
+    <a href="https://wa.me/966549321105" target="_blank" rel="noopener" class="ms-wa">واتساب مباشر</a>
   </div>
- </div>
-</section>
 
-<section class="details">
- <div class="container">
-  <div class="section-title">
-   <h2>تفاصيل خدماتنا</h2>
-   <p>خدمات متعددة لاحتياجات التنظيف المختلفة</p>
-  </div>
+  <script>
+    function submitToEmail(event) {
+      event.preventDefault();
+      var name = document.getElementById("clientName").value.trim();
+      var phone = document.getElementById("clientPhone").value.trim();
+      var service = document.getElementById("clientService").value;
+      var district = document.getElementById("clientDistrict").value.trim();
+      var details = document.getElementById("clientDetails").value.trim();
 
-  <div class="detail-grid">
-   <div class="detail-box">
-    <h3>تنظيف الشقق والفلل والمنازل</h3>
-    <p>
-    تختلف احتياجات تنظيف العقارات حسب المساحة
-    وعدد الغرف وطبيعة الاستخدام.
-    يتم تحديد نطاق الخدمة وفق تفاصيل المكان
-    والأعمال المطلوبة.
-    </p>
-   </div>
+      var recipient = "da3mnyid3mny@gmail.com";
+      var subject = encodeURIComponent("طلب خدمة جديدة: " + service + " - " + name);
+      var body = encodeURIComponent(
+        "الاسم: " + name + "\n" +
+        "رقم الجوال: " + phone + "\n" +
+        "الخدمة المطلوبة: " + service + "\n" +
+        "الحي في المدينة المنورة: " + district + "\n" +
+        "تفاصيل إضافية: " + details
+      );
 
-   <div class="detail-box">
-    <h3>تنظيف خزانات المياه</h3>
-    <p>
-    تشمل الخدمة الخزانات الأرضية والعلوية،
-    مع تحديد طريقة التنظيف حسب نوع الخزان
-    وحالته وسعته.
-    </p>
-   </div>
+      var statusEl = document.getElementById("formStatus");
+      statusEl.style.display = "block";
 
-   <div class="detail-box">
-    <h3>تنظيف الكنب والسجاد</h3>
-    <p>
-    يتم تحديد أسلوب التنظيف حسب نوع القماش
-    والخامة ودرجة الاتساخ، مع الاهتمام
-    بالبقع والأوساخ المتراكمة.
-    </p>
-   </div>
-
-   <div class="detail-box">
-    <h3>تنظيف المفروشات والشركات</h3>
-    <p>
-    يمكن تحديد الأعمال المطلوبة للمفروشات
-    والمنشآت التجارية وفق المساحة
-    وطبيعة الاستخدام.
-    </p>
-   </div>
-  </div>
- </div>
-</section>
-
-<section id="request" class="contact">
- <div class="container">
-  <div class="section-title">
-   <h2 style="color:white">اطلب خدمة التنظيف الآن</h2>
-   <p style="color:#D5E3EC">
-    أرسل بياناتك وتفاصيل الخدمة المطلوبة
-   </p>
-  </div>
-
-  <form class="form-box" id="leadForm">
-
-   <label>الاسم بالكامل</label>
-   <input type="text" id="customerName"
-          placeholder="اكتب اسمك" required>
-
-   <label>رقم الجوال</label>
-   <input type="tel" id="customerPhone"
-          placeholder="05xxxxxxxx" required>
-
-   <label>نوع الخدمة</label>
-   <select id="serviceType" required>
-    <option value="">اختر الخدمة</option>
-    <option>تنظيف شقق</option>
-    <option>تنظيف فلل</option>
-    <option>تنظيف منازل</option>
-    <option>تنظيف خزانات</option>
-    <option>تنظيف كنب ومجالس</option>
-    <option>تنظيف سجاد وموكيت</option>
-    <option>تنظيف مفروشات</option>
-    <option>تنظيف شركات</option>
-   </select>
-
-   <label>الحي داخل المدينة المنورة</label>
-   <input type="text" id="district"
-          placeholder="اسم الحي">
-
-   <label>تفاصيل الطلب</label>
-   <textarea id="notes" rows="3"
-             placeholder="اكتب تفاصيل الخدمة"></textarea>
-
-   <button class="submit" type="submit">
-    إرسال الطلب عبر واتساب
-   </button>
-   <p style="font-size:12px;color:#64748b">
-    سيتم فتح واتساب لإرسال تفاصيل طلبك.
-   </p>
-  </form>
- </div>
-</section>
-
-<section class="faq">
- <div class="container">
-  <div class="section-title">
-   <h2>الأسئلة الشائعة عن خدمات التنظيف</h2>
-  </div>
-
-  <details>
-   <summary>ما خدمات التنظيف المتاحة بالمدينة المنورة؟</summary>
-   <p>تشمل تنظيف الشقق والفلل والمنازل والخزانات والكنب
-   والسجاد والموكيت والمفروشات والشركات.</p>
-  </details>
-
-  <details>
-   <summary>هل يمكن طلب تنظيف فيلا كاملة؟</summary>
-   <p>يمكن تحديد نطاق تنظيف الفيلا حسب المساحة
-   وعدد الغرف والأعمال المطلوبة.</p>
-  </details>
-
-  <details>
-   <summary>هل تتوفر خدمة تنظيف خزانات المياه؟</summary>
-   <p>نعم، تشمل قائمة الخدمات تنظيف الخزانات
-   الأرضية والعلوية حسب نوع الخزان.</p>
-  </details>
-
-  <details>
-   <summary>هل يمكن تنظيف الكنب والسجاد؟</summary>
-   <p>نعم، تتوفر خدمات تنظيف الكنب والمجالس
-   والسجاد والموكيت حسب نوع الخامة.</p>
-  </details>
-
-  <details>
-   <summary>كيف يمكن معرفة سعر خدمة التنظيف؟</summary>
-   <p>يتم تحديد التكلفة حسب نوع الخدمة والمساحة
-   وكمية العمل المطلوبة.</p>
-  </details>
-
-  <details>
-   <summary>كيف أحجز خدمة تنظيف؟</summary>
-   <p>يمكنك التواصل عبر الاتصال أو واتساب
-   أو إرسال طلب من خلال النموذج الموجود بالصفحة.</p>
-  </details>
-
- </div>
-</section>
-
-<section class="map">
- <div class="container">
-  <div class="section-title">
-   <h2>نطاق خدماتنا في المدينة المنورة</h2>
-   <p>خدمات التنظيف داخل المدينة المنورة</p>
-  </div>
-  <iframe
-   src="https://www.google.com/maps?q=Al%20Madinah%20Saudi%20Arabia&output=embed"
-   loading="lazy"
-   title="خريطة المدينة المنورة">
-  </iframe>
- </div>
-</section>
-
-</main>
-
-<footer>
- <div class="container">
-  <h3>[اسم الشركة]</h3>
-  <p>المدينة المنورة - المملكة العربية السعودية</p>
-  <p>رقم التواصل: 0549321105</p>
-  <a href="tel:+966549321105"
-     style="color:white">اتصل بنا</a>
- </div>
-</footer>
-
-<a class="float-wa"
- href="https://wa.me/966549321105"
- target="_blank"
- rel="noopener">
- واتساب
-</a>
-
-<script>
-document.getElementById("leadForm")
-.addEventListener("submit",function(e){
-
- e.preventDefault();
-
- const name =
- document.getElementById("customerName").value;
-
- const phone =
- document.getElementById("customerPhone").value;
-
- const service =
- document.getElementById("serviceType").value;
-
- const district =
- document.getElementById("district").value;
-
- const notes =
- document.getElementById("notes").value;
-
- const message =
- "طلب خدمة تنظيف جديد%0A" +
- "الاسم: " + encodeURIComponent(name) + "%0A" +
- "الجوال: " + encodeURIComponent(phone) + "%0A" +
- "الخدمة: " + encodeURIComponent(service) + "%0A" +
- "الحي: " + encodeURIComponent(district) + "%0A" +
- "التفاصيل: " + encodeURIComponent(notes);
-
- window.open(
- "https://wa.me/966549321105?text=" + message,
- "_blank"
- );
-});
-</script>
+      window.location.href = "mailto:" + recipient + "?subject=" + subject + "&body=" + body;
+    }
+  </script>
 
 </body>
 </html>
